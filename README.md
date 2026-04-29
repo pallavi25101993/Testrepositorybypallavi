@@ -4,7 +4,7 @@
 
 ## Phase 1: Foundation (2-3 months)
 #### Linux and Shell Scripting
-bash
+```bash
 Topics:
 ├── Linux Administration
 |   ├── Linux Installation
