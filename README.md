@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# 🚀 DevOps and Cloud Engineering Learning Path 2024
+# 🚀 DevOps and Cloud Engineering Learning Path 2026
 
 >Note: If you found the content helpful, consider giving the repository a star ⭐
 
