@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 DevOps and Cloud Engineering Learning Path 2024
 
 >Note: If you found the content helpful, consider giving the repository a star ⭐
@@ -33,6 +34,16 @@ This repository contains a structured learning path for beginners entering the D
 #### Linux and Shell Scripting
 ```bash
 # Topics:
+=======
+# DevOps and Cloud Engineering Learning Path 
+
+<img width="1173" height="904" alt="image" src="https://github.com/user-attachments/assets/100f4944-e9db-47e1-b242-dd6dded518e1" />
+
+## Phase 1: Foundation (2-3 months)
+#### Linux and Shell Scripting
+```bash
+Topics:
+>>>>>>> 99e834bfd2348bad1c5d859e3bfbdfa728378379
 ├── Linux Administration
 |   ├── Linux Installation
 │   ├── Command Line Basics
@@ -46,6 +57,7 @@ This repository contains a structured learning path for beginners entering the D
     ├── Functions
     └── Automation Scripts
 ```
+<<<<<<< HEAD
 
 #### Programming Foundation
 Choose one:
@@ -181,3 +193,5 @@ For any queries or suggestions, please open an issue in this repository.
 ---
 Made with ❤️ by [Piyush Sachdeva]
 Last updated: October 2024
+=======
+>>>>>>> 99e834bfd2348bad1c5d859e3bfbdfa728378379
